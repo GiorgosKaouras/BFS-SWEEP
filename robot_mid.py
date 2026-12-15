@@ -22,7 +22,6 @@ def load_world(path):
             assert s in valid, f"Άκυρο σύμβολο: {s}"
     return world
 
-
 def print_world(world, r, c) -> None:
     """Εμφάνιση του κόσμου και της θέσης του ρομπότ σε αυτόν"""
     for i in range(rows):
