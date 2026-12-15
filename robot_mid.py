@@ -44,8 +44,6 @@ def neighbors(world, r, c):
 
 def bfs_path_to_nearest_item(world, start):
 
-    """Στρατηγική BFS στο αμέσως επόμενο πλησιέστερο αντικείμενο"""
-
     queue = deque([start])
     parent = {start: None}
     path = []
