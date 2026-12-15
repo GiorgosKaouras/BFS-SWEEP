@@ -3,12 +3,11 @@ from collections import deque
 rows, cols = 10, 10
 empty, obst, item = ".", "#", "*"
 
-
 def load_world(path):
     """Δέχεται ως όρισμα το δοθέν από τον χρήστη path
     και επιστρέφεται 2D list του κόσμου έπειτα από έλεγχο εγκυρότητάς του"""
     world = []
-    # Οτιδήποτε έχει να κάνει με το άνοιγμα του αρχείου και εξαιρέσεις βάσει πιθανών λανθασμένων εισόδων του χρήστη
+    
     try:
         with open(path, "r", encoding="utf-8") as f:
             for line in f:
