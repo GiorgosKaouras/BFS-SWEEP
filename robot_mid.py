@@ -21,7 +21,7 @@ def load_world(path):
     return world
 
 def print_world(world, r, c) -> None:
-    """Εμφάνιση του κόσμου και της θέσης του ρομπότ σε αυτόν"""
+
     for i in range(rows):
         line = []
         for j in range(cols):
