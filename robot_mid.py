@@ -31,7 +31,6 @@ def print_world(world, r, c) -> None:
         print(" ".join(line))
     print()
 
-
 def in_bounds(r: int, c: int) -> bool:
     """Έλεγχος συντεταγμένων (r, c) ως προς την οριοθέτηση του κόσμου"""
     return 0 <= r < rows and 0 <= c < cols
