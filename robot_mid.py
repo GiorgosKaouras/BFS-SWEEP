@@ -40,14 +40,12 @@ def neighbors(world, r, c):
         if in_bounds(nr, nc) and world[nr][nc] != obst:
             yield nr, nc
 
-
 def bfs_path_to_nearest_item(world, start):
 
     queue = deque([start])
     parent = {start: None}
     path = []
     visited = ()
-
     # Επανάληψη για όσο υπάρχουν στην ουρά σημεία προς εξέταση
     while queue:
         position = queue.popleft()
