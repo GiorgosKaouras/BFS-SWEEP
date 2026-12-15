@@ -1,6 +1,5 @@
 from collections import deque
 
-# Αρχικοποίηση ορίων κόσμου και ορισμός των συμβόλων αυτού
 rows, cols = 10, 10
 empty, obst, item = ".", "#", "*"
 
