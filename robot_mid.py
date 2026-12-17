@@ -33,7 +33,7 @@ def in_bounds(r: int, c: int) -> bool:
     return 0 <= r < rows and 0 <= c < cols
 
 def neighbors(world, r, c):
-    """Εύρεση γειτόνων των δοθέντων συντεταγμένων του κόσμου"""
+
     for dr, dc in [(0,-1),(0,1),(-1,0),(1,0)]:
         nr, nc = r+dr, c+dc
         if in_bounds(nr, nc) and world[nr][nc] != obst:
