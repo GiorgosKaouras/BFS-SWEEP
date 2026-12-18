@@ -200,7 +200,6 @@ def run(strategy="BFS", verbose_every=10):
         if show:
             print_world(world, r, c)
 
-
     print(f"Τελικό σκορ: {score}, Βήματα: {steps}, Στρατηγική: {strategy}")
     print("Το παιχνίδι τερματίστηκε επειδή " + ("συλλέχθηκαν όλα τα αντικείμενα"
           if all_items_collected else "συμπληρώθηκαν τα επιτρεπόμενα βήματα"
