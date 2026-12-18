@@ -206,6 +206,5 @@ def run(strategy="BFS", verbose_every=10):
           if all_items_collected else "συμπληρώθηκαν τα επιτρεπόμενα βήματα"
           if steps == 80 else "το ρομπότ εγκλωβίστηκε ανάμεσα σε εμπόδια"))
 
-
 file_path = input("Δώσε το όνομα ή τη διαδρομή του αρχείου world.txt: ")
 run(input("Δώσε την επιθυμητή στρατηγική (BFS ή sweep): "))
