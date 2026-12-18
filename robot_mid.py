@@ -67,7 +67,6 @@ def bfs_path_to_nearest_item(world, start):
     # Επιστροφή της διαδρομής με σειρά από την αρχή προς τον στόχο
     return path[::-1]
 
-
 def next_step_sweep(world, r, c, direction):
     """Στρατηγική sweep με επιστροφή του επόμενου σωστού βήματος ανάλογα της κατεύθυνσης
     και προειδοποίησης σε περίπτωση εμποδίου (Boolean)"""
