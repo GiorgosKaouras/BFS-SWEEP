@@ -21,7 +21,6 @@ def load_world(path):
     return world
 
 def print_world(world, r, c) -> None:
-
     for i in range(rows):
         line = []
         for j in range(cols):
