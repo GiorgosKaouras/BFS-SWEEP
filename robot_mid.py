@@ -80,7 +80,6 @@ def is_valid(y,x):
     world = load_world(file_path)
     return in_bounds(y, x) and world[y][x] != obst
 
-
 def sweep_obstacle(r, c, direction):
     """Στρατηγική sweep σε περίπτωση εμποδίου, με σκοπό την παράκαμψή του"""
     # Δύο εναλλακτικές παράκαμψης, από πάνω ή από κάτω
