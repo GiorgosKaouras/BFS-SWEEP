@@ -169,7 +169,6 @@ def run(strategy="BFS", verbose_every=10):
             else:
                 break
         else:
-
             # Αν η στρατηγική είναι η sweep, γίνεται έλεγχος για εμπόδια και
             # γίνεται το επόμενο βήμα με την κλασσική sweep ή καλείται η εναλλακτική διαδρομή σε περίπτωση εμποδίου
             if not alternative_sweep:
