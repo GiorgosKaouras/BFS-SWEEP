@@ -189,7 +189,6 @@ def run(strategy="BFS", verbose_every=10):
                     steps-=1
                     alternative_sweep, show = False, False
         steps += 1
-
         # Ενημέρωση του χρήστη μέσω εμφάνισης στο τερματικό για τα στατιστικά του παιχνιδιού με καθορισμένη συχνότητα
         if verbose_every and steps % verbose_every == 0:
             print(f"Step: {steps} | Position=({r},{c}) | Score={score} | Strategy={strategy}")
