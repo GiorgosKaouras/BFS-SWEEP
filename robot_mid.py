@@ -38,7 +38,6 @@ def neighbors(world, r, c):
             yield nr, nc
 
 def bfs_path_to_nearest_item(world, start):
-
     queue = deque([start])
     parent = {start: None}
     path = []
