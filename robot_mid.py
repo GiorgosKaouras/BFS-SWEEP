@@ -180,7 +180,6 @@ def run(strategy="BFS", verbose_every=10):
                     alternative_sweep, show = True, False
                     steps -= 1
             else:
-
                 # Επανάληψη για όσο η ακολουθία βημάτων ανήκει στην εναλλακτική διαδρομή
                 if alternative_path:
                     step_of_path = alternative_path.popleft()
